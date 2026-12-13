@@ -1,3 +1,4 @@
 .venv_linux/
 __pycache__/
 *.pyc
+outputs/*_fp32.onnx
